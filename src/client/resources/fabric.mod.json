@@ -1,7 +1,7 @@
 {
 	"schemaVersion": 1,
 	"id": "effectmonitor",
-	"version": "1.0.9",
+	"version": "1.1.0",
 	"name": "Effect Monitor",
 	"description": "A lightweight client-side mod that notifies you when your potion effects are about to expire.",
 	"authors": ["Shantek"],
